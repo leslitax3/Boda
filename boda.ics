@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invitacion//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:boda-lesly-elvis-20271009@invitacion
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:La boda de Lesly y Elvis
+LOCATION:Pelham Bay Split Rock Golf Course\, Pelham\, New York
+DESCRIPTION:9 de Octubre 2027 en Pelham Bay Split Rock Golf Course\, Pelham\, New York. Invitación formal a seguir.
+END:VEVENT
+END:VCALENDAR
